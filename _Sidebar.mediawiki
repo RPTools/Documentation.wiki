@@ -1,18 +1,24 @@
-navigation
-mainpage|mainpage-description
-randompage-url|randompage
-helppage|help
+Main page
+Random page
+Help
 Basic Usage
-Category:Tutorial|Tutorials
-Chat Commands|Chat Commands
-Dice Expressions|Dice Expressions
-Glossary|Glossary
+Tutorials
+Chat Commands
+Dice Expressions
+Glossary
 Macro Reference
-Category:Macro Function|List of Functions
-Category:Roll Option|Roll Options
-Category:Special Variable|Special Variables
-Category:Cookbook|Macro Cookbook
+List of Functions
+Roll Options
+Special Variables
+Macro Cookbook
 Editors
-Editor|Editor Discussion
-Special:Recentchanges|Recent Changes
-TOOLBOX
+Editor Discussion
+Recent Changes
+Tools
+What links here
+Related changes
+Upload file
+Special pages
+Printable version
+Permanent link
+Page information
