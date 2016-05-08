@@ -1,0 +1,71 @@
+__NOTOC__
+Welcome to the RPTools Documentation Wiki, currently we are heavily focused on documentation for [http://www.rptools.net/index.php?page=maptool MapTool], but documentation for any application in the [http://www.rptools.net RPTools] suite is welcome.
+
+This wiki is a '''work in progress''' and currently consists of {{NUMBEROFARTICLES}} articles (most of which are macro function articles), so finding exactly what you need may take a little effort at times. If you would like to help contribute to the maintenance of this wiki feel free to create an account and take a look at our [[Editor|editing guidelines]].
+Unfortunately due to a large amount of spam from new user accounts you will need to send a PM to Craig on the RPTools forums (http://forums.rptools.net) to create an account. 
+{| width=100% cellpadding=5px <!--- Do not edit this line --->
+| width=50% valign=top | <!--- Do not edit this line --->
+<big>'''Topics you may be interested in:'''</big>
+==Basic MapTool Use==
+
+* [[MapTool FAQ]]
+* [[Introduction to Mapping]]
+* [[Introduction to Game Hosting]]
+* [[Introduction to Tokens]]
+* [[Introduction to Properties]]
+* [[MapTool Preferences]]
+* [[Introduction to Macro Writing]]
+** [[Introduction to Macro Branching]]
+** [[More Branching Options]]
+** [[Introduction to Macro Loops]]
+* [[Stack Size|About Java Memory Settings]]
+* [[Glossary|MapTool Glossary]]
+* [[Introduction to Vision Blocking]]
+* [[Introduction to Lights and Sights]]
+* [[Introduction to Campaign Repositories]]
+* [[Network Connection Problems and Solutions]]
+* [[Feature List]]
+* [[Shortcut Keys]]
+
+===Chat & Dice Rolling===
+
+* [[Chat Commands]]
+* [[Dice Expressions]]
+* [[Macros:Roll:types | [ ] Roll formatting options]]
+* [[Macros:Roll:output|Roll visibility options]]
+
+===Resources for Users===
+
+* [[Dice Box|Dice Box]]
+* [[Frameworks|Frameworks]]
+| width=50% valign=top | <!--- Do not edit this line --->
+<big>&nbsp;</big> <!--- To even out spacing with the first column --->
+
+==Macro Technical Reference==
+
+* [[:Category:Macro|Macro Reference]]
+* [[:Category:Macro Function|List of Functions]]
+* [[Macros:Branching and Looping | Branching and Looping Options]]
+* [[Variable Types]]
+* [[:Category:Special Variable|Special Variables]]
+* [[:Category:Event|List of events]]
+* [[:Category:Tutorial|Macro Tutorials]]
+* [[:Category:How To|Macros How To]]
+* [[:Category:Cookbook|Macro Code Cookbook]]
+* [[Macro Tips and Tricks]]
+* [[Macro FAQ]]
+
+===Tokens===
+
+* [[Token|MapTool Tokens]]
+* [[Token Types]]
+
+===Miscellaneous===
+
+* [[Supported CSS Styles]]
+* [[Sample Ruleset]]
+* [[Java 64 fails when using Launcher]]
+* [[MapTool ChangeLog (by build version)]]
+|} <!--- Do not edit this line --->
+{{Languages|Main Page}}
+
